@@ -81,8 +81,8 @@
   },
   "chapter-10-03.md:6": {
     "Ритуальная маскировка": "chapter-10-03-s6-ability-1",
-    "Кража искры": "chapter-10-03-s6-ability-2",
-    "Зрение искры": "chapter-10-03-s6-ability-3"
+    "Похищение искры": "chapter-10-03-s6-ability-2",
+    "Видение искр": "chapter-10-03-s6-ability-3"
   },
   "chapter-10-04.md:6": {
     "Драконья чешуя": "chapter-10-04-s6-ability-1",
@@ -201,10 +201,10 @@
     "Защита от гадания": "chapter-10-03-s7-ability-3"
   },
   "chapter-10-04.md:7": {
-    "Ошеломление — драконье величие": "chapter-10-04-s7-ability-1",
-    "Неистовство": "chapter-10-04-s7-ability-2",
+    "Трепет (Драконий ужас)": "chapter-10-04-s7-ability-1",
+    "Безумие": "chapter-10-04-s7-ability-2",
     "Психологическое внушение": "chapter-10-04-s7-ability-3",
-    "Успокоение": "chapter-10-04-s7-ability-4",
+    "Умиротворение": "chapter-10-04-s7-ability-4",
     "Чтение мыслей": "chapter-10-04-s7-ability-5"
   },
   "chapter-10-05.md:7": {
@@ -315,7 +315,7 @@
   },
   "chapter-10-02.md:8": {
     "Фокусы": "chapter-10-02-s8-ability-1",
-    "Приёмы фокусов": "chapter-10-02-s8-ability-2"
+    "Быстрое применение фокусов": "chapter-10-02-s8-ability-2"
   },
   "chapter-10-03.md:8": {
     "Личное обаяние": "chapter-10-03-s8-ability-1",
@@ -451,7 +451,7 @@
     "Духовное зрение": "chapter-10-03-s9-ability-5"
   },
   "chapter-10-02.md:9": {
-    "Открывание дверей": "chapter-10-02-s9-ability-1",
+    "Открытие дверей": "chapter-10-02-s9-ability-1",
     "Владение ритуальной магией": "chapter-10-02-s9-ability-2",
     "Духовное зрение": "chapter-10-02-s9-ability-3"
   },
