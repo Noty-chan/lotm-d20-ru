@@ -197,7 +197,15 @@
   },
   "chapter-10-01.md:6": {
     "Превращение": "chapter-10-01-s6-ability-1",
-    "Улучшение других способностей": "chapter-10-01-s6-ability-2"
+    "Улучшение других способностей": "chapter-10-01-s6-ability-2",
+    "Противодействие гаданию": "chapter-10-01-s6-ability-2-1",
+    "Управление огнём": "chapter-10-01-s6-ability-2-2",
+    "Огненный прыжок": "chapter-10-01-s6-ability-2-3",
+    "Воздушные пули": "chapter-10-01-s6-ability-2-4",
+    "Ложное подводное дыхание": "chapter-10-01-s6-ability-2-5",
+    "Бумажная фигурка-заменитель и перенос урона": "chapter-10-01-s6-ability-2-6",
+    "Бумажное оружие": "chapter-10-01-s6-ability-2-7",
+    "Создание иллюзий": "chapter-10-01-s6-ability-2-8"
   },
   "chapter-10-02.md:6": {
     "Запись": "chapter-10-02-s6-ability-1"
@@ -404,7 +412,9 @@
   },
   "chapter-10-02.md:7": {
     "Астрология": "chapter-10-02-s7-ability-1",
-    "Предчувствие опасности": "chapter-10-02-s7-ability-2"
+    "Предчувствие опасности": "chapter-10-02-s7-ability-2",
+    "Гадание": "chapter-10-02-s7-ability-1-1",
+    "Создание помех": "chapter-10-02-s7-ability-1-2"
   },
   "chapter-10-01.md:7": {
     "Перенос урона": "chapter-10-01-s7-ability-1",
@@ -553,7 +563,15 @@
   },
   "chapter-10-02.md:8": {
     "Фокусы": "chapter-10-02-s8-ability-1",
-    "Быстрое применение фокусов": "chapter-10-02-s8-ability-2"
+    "Быстрое применение фокусов": "chapter-10-02-s8-ability-2",
+    "Заморозка": "chapter-10-02-s8-ability-1-1",
+    "Ветер": "chapter-10-02-s8-ability-1-2",
+    "Подножка": "chapter-10-02-s8-ability-1-3",
+    "Вспышка": "chapter-10-02-s8-ability-1-4",
+    "Туман": "chapter-10-02-s8-ability-1-5",
+    "Электрошок": "chapter-10-02-s8-ability-1-6",
+    "Горение": "chapter-10-02-s8-ability-1-7",
+    "Возврат": "chapter-10-02-s8-ability-1-8"
   },
   "chapter-10-03.md:8": {
     "Личное обаяние": "chapter-10-03-s8-ability-1",
