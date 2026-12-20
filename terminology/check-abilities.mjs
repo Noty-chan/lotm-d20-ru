@@ -19,6 +19,14 @@ console.log('Текст сохранён во всех 22 путях. Уника
 
 const byId = new Map(Object.values(catalog).flatMap(group =>
   Object.entries(group).map(([label, id]) => [id, label])))
+// A nested spell retains its group ID as the prefix, e.g. ability-4-1.
+for (const [key, group] of Object.entries(catalog)) {
+  const local = new Set(Object.values(group))
+  for (const id of local) {
+    const parent = id.match(/^(.+-ability-\d+)-\d+$/)?.[1]
+    if (parent && !local.has(parent)) throw Error('Нет группы в ' + key + ': ' + id)
+  }
+}
 const ledger = new Set()
 for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd().split(/\r?\n/).slice(1)) {
   const fields = line.split('\t')
@@ -30,7 +38,7 @@ for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd()
   ledger.add(id)
 }
 for (const [key, group] of Object.entries(catalog)) {
-  if (!/^chapter-10-0[1-7]\.md:[6-9]$/.test(key)) continue
+  if (!/^chapter-10-0[1-8]\.md:[6-9]$/.test(key)) continue
   for (const id of Object.values(group)) if (!ledger.has(id)) throw Error('Нет источника: ' + id)
 }
 console.log('Уникальных записей с источником:', ledger.size)
