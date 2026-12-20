@@ -57,7 +57,15 @@
   },
   "chapter-10-22.md:6": {
     "Бедствие": "chapter-10-22-s6-ability-1",
-    "Психический шторм": "chapter-10-22-s6-ability-2"
+    "Психический шторм": "chapter-10-22-s6-ability-2",
+    "Пассивно": "chapter-10-22-s6-ability-1-1",
+    "Активно": "chapter-10-22-s6-ability-1-2",
+    "Ограничение действий": "chapter-10-22-s6-ability-1-3",
+    "Хаос и потеря контроля": "chapter-10-22-s6-ability-1-4",
+    "Неудачное действие": "chapter-10-22-s6-ability-1-5",
+    "Усиление дурного знамения": "chapter-10-22-s6-ability-1-6",
+    "Усиление отрицательных эффектов": "chapter-10-22-s6-ability-1-7",
+    "Затруднённые действия": "chapter-10-22-s6-ability-1-8"
   },
   "chapter-10-15.md:6": {
     "Создание паутины": "chapter-10-15-s6-ability-1",
@@ -257,7 +265,11 @@
     "Управление формой": "chapter-10-21-s7-ability-2-4"
   },
   "chapter-10-22.md:7": {
-    "Удача": "chapter-10-22-s7-ability-1"
+    "Удача": "chapter-10-22-s7-ability-1",
+    "Чрезвычайная удача": "chapter-10-22-s7-ability-1-1",
+    "Довольно сильная удача": "chapter-10-22-s7-ability-1-2",
+    "Обычная удача": "chapter-10-22-s7-ability-1-3",
+    "Особая удача": "chapter-10-22-s7-ability-1-4"
   },
   "chapter-10-15.md:7": {
     "Проклятие": "chapter-10-15-s7-ability-1",
@@ -513,7 +525,13 @@
   },
   "chapter-10-22.md:8": {
     "Гадание": "chapter-10-22-s8-ability-1",
-    "Вычисление": "chapter-10-22-s8-ability-2"
+    "Вычисление": "chapter-10-22-s8-ability-2",
+    "Противодействие гаданию": "chapter-10-22-s8-ability-1-1",
+    "Толкование гадания": "chapter-10-22-s8-ability-2-1",
+    "Точный бой": "chapter-10-22-s8-ability-2-2",
+    "Осознание положения": "chapter-10-22-s8-ability-2-3",
+    "Просчёт обстоятельств": "chapter-10-22-s8-ability-2-4",
+    "Быстрое уклонение": "chapter-10-22-s8-ability-2-5"
   },
   "chapter-10-05.md:8": {
     "Прирост характеристик": "chapter-10-05-s8-ability-1",
@@ -618,7 +636,10 @@
   "chapter-10-22.md:9": {
     "Чрезвычайная интуиция": "chapter-10-22-s9-ability-1",
     "Предчувствие опасности": "chapter-10-22-s9-ability-2",
-    "Духовное зрение": "chapter-10-22-s9-ability-3"
+    "Духовное зрение": "chapter-10-22-s9-ability-3",
+    "Наблюдение": "chapter-10-22-s9-ability-1-1",
+    "Прислушивание": "chapter-10-22-s9-ability-1-2",
+    "Полузабытьё": "chapter-10-22-s9-ability-1-3"
   },
   "chapter-10-15.md:9": {
     "Изменение тела": "chapter-10-15-s9-ability-1",
