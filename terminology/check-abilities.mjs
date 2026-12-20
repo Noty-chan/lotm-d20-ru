@@ -22,7 +22,7 @@ b.core.ruler.push('check-path-lists', ({tokens,env}) => {
 })
 for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f))){
  let s=fs.readFileSync('docs/book/'+f,'utf8'),env={relativePath:'book/'+f},html=b.render(s,env)
- const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'13':[3],'14':[2],'17':[2,3]}
+ const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'13':[2,3],'14':[2],'17':[2,3,2]}
  const expectedGroups=groups[f.slice(-5,-3)]
  if(expectedGroups && env.options?.join()!==expectedGroups.join())throw Error('Проверьте вложенные варианты '+f)
  const plain=h=>h.replace(/<[^>]+>/g,'')
