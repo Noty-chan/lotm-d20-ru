@@ -5,8 +5,26 @@ let a=await createMarkdownRenderer(process.cwd()),ids=[]
 let before={}
 for(let f of fs.readdirSync('docs/book'))if(/^chapter-10-\d\d.md$/.test(f))before[f]=a.render(fs.readFileSync('docs/book/'+f,'utf8'),{relativePath:'book/'+f})
 const b=a.use(pathTypography)
+b.core.ruler.push('check-path-lists', ({tokens,env}) => {
+  let items, start, options
+  for (const token of tokens) {
+    if (token.type === 'ordered_list_open' && !token.level) {
+      items = 0
+      start = token.map[0] + 1
+      options = token.attrGet('class')?.includes('path-options')
+    }
+    if (token.type === 'list_item_open' && token.level === 1) items++
+    if (token.type === 'ordered_list_close' && !token.level) {
+      if (items === 1) throw Error(env.relativePath+':'+start+' — проверьте разрыв списка')
+      if (options) (env.options ??= []).push(items)
+    }
+  }
+})
 for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f))){
- let s=fs.readFileSync('docs/book/'+f,'utf8'),html=b.render(s,{relativePath:'book/'+f})
+ let s=fs.readFileSync('docs/book/'+f,'utf8'),env={relativePath:'book/'+f},html=b.render(s,env)
+ const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'13':[3],'14':[2],'17':[2,3]}
+ const expectedGroups=groups[f.slice(-5,-3)]
+ if(expectedGroups && env.options?.join()!==expectedGroups.join())throw Error('Проверьте вложенные варианты '+f)
  const plain=h=>h.replace(/<[^>]+>/g,'')
  if(plain(before[f])!==plain(html))throw Error(f)
  ids.push(...html.matchAll(/data-ability="([^"]+)"/g))
@@ -14,7 +32,7 @@ for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f
 const catalog = JSON.parse(fs.readFileSync('docs/.vitepress/abilities.json','utf8'))
 const expected=Object.values(catalog).flatMap(Object.values)
 const actual=ids.map(m=>m[1])
-if(Object.keys(before).length!==22 || new Set(actual).size!==actual.length || actual.sort().join()!==expected.sort().join())throw Error('Проверьте границы способностей')
+if(Object.keys(before).length!==22 || new Set(actual).size!==actual.length || actual.sort().join()!==expected.sort().join())throw Error('Проверьте границы способностей: '+expected.filter(id=>actual.filter(value=>value===id).length!==1).join(', '))
 console.log('Текст сохранён во всех 22 путях. Уникальных способностей:',actual.length)
 
 const byId = new Map(Object.values(catalog).flatMap(group =>

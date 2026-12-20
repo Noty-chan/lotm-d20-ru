@@ -8,6 +8,15 @@ export function pathTypography(md) {
     let entries, prefixes = []
     for (let i = 0; i < tokens.length; i++) {
       const block = tokens[i], line = tokens[i+1]
+      // A multi-paragraph option owns its examples, conditions and sublists.
+      if (block.type === 'ordered_list_open' && block.level === 0) {
+        let count = 0, paragraphs = 0
+        for (let j = i + 1; j < tokens.length && tokens[j].level > 0; j++) {
+          if (tokens[j].level === 1 && tokens[j].type === 'list_item_open') count++
+          if (tokens[j].level === 2 && tokens[j].type === 'paragraph_open') paragraphs++
+        }
+        if (count > 1 && paragraphs > count) block.attrJoin('class','path-options path-'+file[2])
+      }
       if (line?.type !== 'inline') continue
       if (block.tag === 'h1') block.attrJoin('class','path-title path-'+file[2])
       if (block.tag === 'h2') {
@@ -44,7 +53,7 @@ export function pathTypography(md) {
         first.content = first.content.slice(text.content.length)
         parts.unshift(open,text,new first.constructor('strong_close','strong',-1))
       }
-      block.attrJoin('class','path-ability')
+      block.attrJoin('class', /-ability-\d+-\d+$/.test(id) ? 'path-subability' : 'path-ability')
       block.attrSet('data-ability',id)
     }
   })
