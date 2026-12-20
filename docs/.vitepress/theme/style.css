@@ -164,3 +164,32 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
 .VPSidebar .VPSidebarItem.level-1.is-active > .item { background: var(--vp-c-brand-soft); }
 .VPSidebar .VPSidebarItem.level-1.is-active .text { font-weight: 700; }
 .VPSidebarItem .text { line-height: 1.4; }
+
+/* Path chapters — a single reading column, with marginal rules for abilities. */
+.vp-doc :is(.path-rank,.path-ability,.path-label) {
+  color: oklch(41% .102 var(--path-hue));
+}
+.dark .vp-doc :is(.path-rank,.path-ability,.path-label) {
+  color: oklch(82% .097 var(--path-hue));
+}
+.vp-doc p.path-ability, .dark .vp-doc p.path-ability {
+  color: inherit;
+  margin-block: 2em .85em;
+}
+.vp-doc .path-ability > .path-label {
+  display: block;
+  font-size: clamp(1.1em, 1em + .4vw, 1.3em);
+  line-height: 1.35;
+  margin-bottom: .45em;
+  overflow-wrap: anywhere;
+}
+.vp-doc .path-ability > .path-label::before, .vp-doc h3.path-ability::before {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-bottom: .72em;
+  background: linear-gradient(to right, currentColor 2.4em, var(--vp-c-divider) 2.4em, transparent);
+}
+@media print {
+  .vp-doc .path-ability > .path-label { break-after: avoid; }
+}

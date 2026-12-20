@@ -1,0 +1,456 @@
+{
+  "chapter-10-03.md:0": {
+    "BUG": "chapter-10-03-s0-ability-1"
+  },
+  "chapter-10-18.md:6": {
+    "Запись свитков": "chapter-10-18-s6-ability-1"
+  },
+  "chapter-10-19.md:6": {
+    "Изготовление чудесных предметов": "chapter-10-19-s6-ability-1",
+    "Потустороннее изготовление": "chapter-10-19-s6-ability-2"
+  },
+  "chapter-10-20.md:6": {
+    "Магические препараты": "chapter-10-20-s6-ability-1"
+  },
+  "chapter-10-21.md:6": {
+    "Скрещивание существ": "chapter-10-21-s6-ability-1",
+    "Создание сильного яда": "chapter-10-21-s6-ability-2"
+  },
+  "chapter-10-22.md:6": {
+    "Бедствие": "chapter-10-22-s6-ability-1",
+    "Психический шторм": "chapter-10-22-s6-ability-2"
+  },
+  "chapter-10-15.md:6": {
+    "Создание паутины": "chapter-10-15-s6-ability-1",
+    "Прикосновение наслаждения": "chapter-10-15-s6-ability-2",
+    "Изначальный кокон": "chapter-10-15-s6-ability-3"
+  },
+  "chapter-10-16.md:6": {
+    "Утрата человечности": "chapter-10-16-s6-ability-1",
+    "Демонизация": "chapter-10-16-s6-ability-2",
+    "Демонические заклинания": "chapter-10-16-s6-ability-3"
+  },
+  "chapter-10-17.md:6": {
+    "Сила живого трупа": "chapter-10-17-s6-ability-1",
+    "Бессмертное тело": "chapter-10-17-s6-ability-2",
+    "Стальная кожа": "chapter-10-17-s6-ability-3",
+    "Потусторонний вес": "chapter-10-17-s6-ability-4",
+    "Власть над гниением": "chapter-10-17-s6-ability-5",
+    "Власть над льдом": "chapter-10-17-s6-ability-6",
+    "Управление живым трупом": "chapter-10-17-s6-ability-7",
+    "Проклятие полнолуния": "chapter-10-17-s6-ability-8"
+  },
+  "chapter-10-13.md:6": {
+    "Авторитет": "chapter-10-13-s6-ability-1",
+    "Предписания": "chapter-10-13-s6-ability-2"
+  },
+  "chapter-10-14.md:6": {
+    "Проницательность": "chapter-10-14-s6-ability-1",
+    "Интрига": "chapter-10-14-s6-ability-2"
+  },
+  "chapter-10-09.md:6": {
+    "Повелевание мёртвыми": "chapter-10-09-s6-ability-1",
+    "Слова мёртвых": "chapter-10-09-s6-ability-2",
+    "Посещение мира духов": "chapter-10-09-s6-ability-3",
+    "Заключение договора с духом мёртвых": "chapter-10-09-s6-ability-4",
+    "Пробуждение нежити": "chapter-10-09-s6-ability-5"
+  },
+  "chapter-10-10.md:6": {
+    "Успокоение души": "chapter-10-10-s6-ability-1",
+    "Зрение духовного тела": "chapter-10-10-s6-ability-2",
+    "Владение ритуалами": "chapter-10-10-s6-ability-3"
+  },
+  "chapter-10-11.md:6": {
+    "Сосредоточение утреннего света": "chapter-10-11-s6-ability-2",
+    "Создание утреннего света": "chapter-10-11-s6-ability-3"
+  },
+  "chapter-10-06.md:6": {
+    "Удостоверение": "chapter-10-06-s6-ability-1"
+  },
+  "chapter-10-07.md:6": {
+    "Анализ": "chapter-10-07-s6-ability-1",
+    "Имитация": "chapter-10-07-s6-ability-2"
+  },
+  "chapter-10-08.md:6": {
+    "Поглощение плоти": "chapter-10-08-s6-ability-1",
+    "Изменение тела": "chapter-10-08-s6-ability-2",
+    "Разрастание клеток": "chapter-10-08-s6-ability-3",
+    "Магия плоти": "chapter-10-08-s6-ability-4"
+  },
+  "chapter-10-03.md:6": {
+    "Ритуальная маскировка": "chapter-10-03-s6-ability-1",
+    "Кража искры": "chapter-10-03-s6-ability-2",
+    "Зрение искры": "chapter-10-03-s6-ability-3"
+  },
+  "chapter-10-04.md:6": {
+    "Драконья чешуя": "chapter-10-04-s6-ability-1",
+    "Внебоевой гипноз": "chapter-10-04-s6-ability-2",
+    "Боевой гипноз": "chapter-10-04-s6-ability-3",
+    "Психологическая невидимость": "chapter-10-04-s6-ability-4"
+  },
+  "chapter-10-05.md:6": {
+    "Зрение глубоководного ныряльщика": "chapter-10-05-s6-ability-1",
+    "Глубокое погружение": "chapter-10-05-s6-ability-2",
+    "Управление ветром": "chapter-10-05-s6-ability-3"
+  },
+  "chapter-10-01.md:6": {
+    "Превращение": "chapter-10-01-s6-ability-1",
+    "Улучшения": "chapter-10-01-s6-ability-2"
+  },
+  "chapter-10-02.md:6": {
+    "Запись": "chapter-10-02-s6-ability-1"
+  },
+  "chapter-10-18.md:7": {
+    "Быстрое божественное слово": "chapter-10-18-s7-ability-1",
+    "Усиление знанием": "chapter-10-18-s7-ability-2",
+    "Заклинатель": "chapter-10-18-s7-ability-3",
+    "Колдовство с материалами": "chapter-10-18-s7-ability-4"
+  },
+  "chapter-10-19.md:7": {
+    "Духовная оценка": "chapter-10-19-s7-ability-1",
+    "Восприятие духовности": "chapter-10-19-s7-ability-2",
+    "Улучшение предметов": "chapter-10-19-s7-ability-3"
+  },
+  "chapter-10-20.md:7": {
+    "Сверхъестественное обоняние": "chapter-10-20-s7-ability-1",
+    "Сверхъестественная жизнь": "chapter-10-20-s7-ability-2",
+    "Высокоскоростное движение": "chapter-10-20-s7-ability-3",
+    "Сверхъестественная регенерация": "chapter-10-20-s7-ability-4",
+    "Заклинания Луны": "chapter-10-20-s7-ability-5",
+    "Заклинания тьмы": "chapter-10-20-s7-ability-6"
+  },
+  "chapter-10-21.md:7": {
+    "Урожай": "chapter-10-21-s7-ability-1",
+    "Управление растениями": "chapter-10-21-s7-ability-2"
+  },
+  "chapter-10-22.md:7": {
+    "Удача": "chapter-10-22-s7-ability-1"
+  },
+  "chapter-10-15.md:7": {
+    "Проклятие": "chapter-10-15-s7-ability-1",
+    "Ритуал проклятия": "chapter-10-15-s7-ability-2",
+    "Чёрное пламя": "chapter-10-15-s7-ability-3",
+    "Власть над морозом": "chapter-10-15-s7-ability-4",
+    "Зеркальная подмена": "chapter-10-15-s7-ability-5",
+    "Подмена волшебной палочкой": "chapter-10-15-s7-ability-6",
+    "Невидимость": "chapter-10-15-s7-ability-7"
+  },
+  "chapter-10-16.md:7": {
+    "Помеха из нижнего мира": "chapter-10-16-s7-ability-1",
+    "Демоническое жертвоприношение": "chapter-10-16-s7-ability-2"
+  },
+  "chapter-10-17.md:7": {
+    "Превращение в оборотня": "chapter-10-17-s7-ability-1",
+    "Духовное проклятие": "chapter-10-17-s7-ability-2",
+    "Частичное превращение": "chapter-10-17-s7-ability-3",
+    "Душевное отчуждение": "chapter-10-17-s7-ability-4",
+    "Проклятие полнолуния": "chapter-10-17-s7-ability-5"
+  },
+  "chapter-10-12.md:7": {
+    "Взятка": "chapter-10-12-s7-ability-1"
+  },
+  "chapter-10-13.md:7": {
+    "Владение оружием": "chapter-10-13-s7-ability-1",
+    "Кнут боли": "chapter-10-13-s7-ability-3"
+  },
+  "chapter-10-14.md:7": {
+    "Управление пламенем": "chapter-10-14-s7-ability-1"
+  },
+  "chapter-10-11.md:7": {
+    "Использование оружия": "chapter-10-11-s7-ability-1",
+    "Мастерство оружия": "chapter-10-11-s7-ability-2"
+  },
+  "chapter-10-10.md:7": {
+    "Принудительное погружение в сон": "chapter-10-10-s7-ability-1",
+    "Превращение в кошмар": "chapter-10-10-s7-ability-2",
+    "Восприятие сновидений": "chapter-10-10-s7-ability-3"
+  },
+  "chapter-10-09.md:7": {
+    "Общение с мёртвыми": "chapter-10-09-s7-ability-1",
+    "Спиритический сеанс с живым": "chapter-10-09-s7-ability-2",
+    "Спиритизм": "chapter-10-09-s7-ability-3",
+    "Местный спиритический сеанс": "chapter-10-09-s7-ability-4",
+    "Помощь духа": "chapter-10-09-s7-ability-5",
+    "Повелевание мёртвыми": "chapter-10-09-s7-ability-6",
+    "Владение ритуалами": "chapter-10-09-s7-ability-7",
+    "Считается ли ваша армия нежити единым целым в бою?": "chapter-10-09-s7-ability-8"
+  },
+  "chapter-10-06.md:7": {
+    "Солнечные заклинания": "chapter-10-06-s7-ability-1",
+    "Солнечный ритуал": "chapter-10-06-s7-ability-2",
+    "Солнечное тело": "chapter-10-06-s7-ability-3"
+  },
+  "chapter-10-07.md:7": {
+    "Искусный бой": "chapter-10-07-s7-ability-1",
+    "Восстановление места событий": "chapter-10-07-s7-ability-2",
+    "Мастер ритуалов": "chapter-10-07-s7-ability-3"
+  },
+  "chapter-10-08.md:7": {
+    "Тёмное зрение": "chapter-10-08-s7-ability-1",
+    "Сокрытие в тени": "chapter-10-08-s7-ability-2",
+    "Обволакивающая тень": "chapter-10-08-s7-ability-3",
+    "Теневое укрытие": "chapter-10-08-s7-ability-4",
+    "Управление тенями": "chapter-10-08-s7-ability-5"
+  },
+  "chapter-10-03.md:7": {
+    "Предчувствие опасности": "chapter-10-03-s7-ability-1",
+    "Разгадывание": "chapter-10-03-s7-ability-2",
+    "Защита от гадания": "chapter-10-03-s7-ability-3"
+  },
+  "chapter-10-04.md:7": {
+    "Ошеломление — драконье величие": "chapter-10-04-s7-ability-1",
+    "Неистовство": "chapter-10-04-s7-ability-2",
+    "Психологическое внушение": "chapter-10-04-s7-ability-3",
+    "Успокоение": "chapter-10-04-s7-ability-4",
+    "Чтение мыслей": "chapter-10-04-s7-ability-5"
+  },
+  "chapter-10-05.md:7": {
+    "Интуитивное восприятие": "chapter-10-05-s7-ability-2",
+    "Возлюбленный моря": "chapter-10-05-s7-ability-3",
+    "Водные заклинания": "chapter-10-05-s7-ability-4"
+  },
+  "chapter-10-02.md:7": {
+    "Астрология": "chapter-10-02-s7-ability-1",
+    "Предчувствие опасности": "chapter-10-02-s7-ability-2"
+  },
+  "chapter-10-01.md:7": {
+    "Перенос урона": "chapter-10-01-s7-ability-1",
+    "Прыжок в пламени": "chapter-10-01-s7-ability-2",
+    "Управление пламенем": "chapter-10-01-s7-ability-3",
+    "Воздушная пуля": "chapter-10-01-s7-ability-4",
+    "Бумажный двойник": "chapter-10-01-s7-ability-5",
+    "Иллюзия": "chapter-10-01-s7-ability-6",
+    "Ложное подводное дыхание": "chapter-10-01-s7-ability-7",
+    "Размягчение костей": "chapter-10-01-s7-ability-8",
+    "Бумажное оружие": "chapter-10-01-s7-ability-9",
+    "Быстрое применение": "chapter-10-01-s7-ability-10",
+    "Реквизит мага": "chapter-10-01-s7-ability-11"
+  },
+  "chapter-10-01.md:8": {
+    "Предчувствие опасности": "chapter-10-01-s8-ability-1",
+    "Бумажные метательные ножи": "chapter-10-01-s8-ability-2",
+    "Владение мышцами": "chapter-10-01-s8-ability-3"
+  },
+  "chapter-10-06.md:8": {
+    "Солнечные заклинания": "chapter-10-06-s8-ability-1",
+    "Преимущество Пути Солнца": "chapter-10-06-s8-ability-2",
+    "Солнечные ритуалы": "chapter-10-06-s8-ability-3"
+  },
+  "chapter-10-07.md:8": {
+    "Пояснение": "chapter-10-07-s8-ability-1",
+    "Мыслительная интуиция": "chapter-10-07-s8-ability-2"
+  },
+  "chapter-10-08.md:8": {
+    "Слуховое восприятие": "chapter-10-08-s8-ability-1",
+    "Скрытое безумие": "chapter-10-08-s8-ability-2",
+    "Слушание": "chapter-10-08-s8-ability-3"
+  },
+  "chapter-10-11.md:8": {
+    "Потусторонний бой": "chapter-10-11-s8-ability-1",
+    "Потусторонняя физическая подготовка": "chapter-10-11-s8-ability-2"
+  },
+  "chapter-10-12.md:8": {
+    "Закон дикости": "chapter-10-12-s8-ability-1",
+    "Психическое сопротивление": "chapter-10-12-s8-ability-2"
+  },
+  "chapter-10-13.md:8": {
+    "Потустороннее обнаружение": "chapter-10-13-s8-ability-1",
+    "Участок": "chapter-10-13-s8-ability-2"
+  },
+  "chapter-10-14.md:8": {
+    "Провокация": "chapter-10-14-s8-ability-1"
+  },
+  "chapter-10-15.md:8": {
+    "Очарование": "chapter-10-15-s8-ability-1",
+    "Снятие очарования": "chapter-10-15-s8-ability-2",
+    "Искажение восприятия": "chapter-10-15-s8-ability-3",
+    "Усиление убеждением": "chapter-10-15-s8-ability-4"
+  },
+  "chapter-10-16.md:8": {
+    "Нечеловеческое тело": "chapter-10-16-s8-ability-1",
+    "Сломать крылья": "chapter-10-16-s8-ability-2",
+    "Демонические подобия заклинаний": "chapter-10-16-s8-ability-3"
+  },
+  "chapter-10-17.md:8": {
+    "Безумное интуитивное действие": "chapter-10-17-s8-ability-1",
+    "Проклятие полнолуния": "chapter-10-17-s8-ability-2"
+  },
+  "chapter-10-18.md:8": {
+    "Боевая магия": "chapter-10-18-s8-ability-1"
+  },
+  "chapter-10-19.md:8": {
+    "Применение ритуалов": "chapter-10-19-s8-ability-1",
+    "Запретные знания": "chapter-10-19-s8-ability-2",
+    "Обследование механизмов": "chapter-10-19-s8-ability-3",
+    "Применение знаний": "chapter-10-19-s8-ability-4"
+  },
+  "chapter-10-20.md:8": {
+    "Чувства животного": "chapter-10-20-s8-ability-1"
+  },
+  "chapter-10-21.md:8": {
+    "Лечение тяжёлых недугов": "chapter-10-21-s8-ability-1",
+    "Исцеление": "chapter-10-21-s8-ability-2",
+    "Сшивание души": "chapter-10-21-s8-ability-3"
+  },
+  "chapter-10-22.md:8": {
+    "Гадание": "chapter-10-22-s8-ability-1",
+    "Вычисление": "chapter-10-22-s8-ability-2"
+  },
+  "chapter-10-05.md:8": {
+    "Прирост характеристик": "chapter-10-05-s8-ability-1",
+    "Состояние ярости": "chapter-10-05-s8-ability-2",
+    "Удар ярости": "chapter-10-05-s8-ability-3"
+  },
+  "chapter-10-09.md:8": {
+    "Глаза смерти": "chapter-10-09-s8-ability-1",
+    "Общение с мёртвыми": "chapter-10-09-s8-ability-2",
+    "Быстрое уклонение": "chapter-10-09-s8-ability-3"
+  },
+  "chapter-10-10.md:8": {
+    "Чтение стихов": "chapter-10-10-s8-ability-1"
+  },
+  "chapter-10-02.md:8": {
+    "Фокусы": "chapter-10-02-s8-ability-1",
+    "Приёмы фокусов": "chapter-10-02-s8-ability-2"
+  },
+  "chapter-10-03.md:8": {
+    "Личное обаяние": "chapter-10-03-s8-ability-1",
+    "Потустороннее красноречие": "chapter-10-03-s8-ability-2",
+    "Введение в заблуждение": "chapter-10-03-s8-ability-3",
+    "Психическое вмешательство": "chapter-10-03-s8-ability-4",
+    "Быстрое уклонение": "chapter-10-03-s8-ability-5"
+  },
+  "chapter-10-04.md:8": {
+    "Состояние Телепата": "chapter-10-04-s8-ability-1",
+    "Моделирование мыслей": "chapter-10-04-s8-ability-2"
+  },
+  "chapter-10-18.md:9": {
+    "Духовное зрение": "chapter-10-18-s9-ability-1",
+    "Взгляд за завесу": "chapter-10-18-s9-ability-2",
+    "Быстрая ритуальная магия": "chapter-10-18-s9-ability-3",
+    "Мастерство ритуалов": "chapter-10-18-s9-ability-4",
+    "Гадание": "chapter-10-18-s9-ability-5"
+  },
+  "chapter-10-19.md:9": {
+    "Пробуждение памяти": "chapter-10-19-s9-ability-1",
+    "Быстрое обучение": "chapter-10-19-s9-ability-2",
+    "Практическая сборка": "chapter-10-19-s9-ability-3",
+    "Духовное Зрение": "chapter-10-19-s9-ability-4"
+  },
+  "chapter-10-20.md:9": {
+    "Приготовление лекарств": "chapter-10-20-s9-ability-1",
+    "Распознавание лекарств": "chapter-10-20-s9-ability-2",
+    "Духовное Зрение": "chapter-10-20-s9-ability-3",
+    "Близость к природе": "chapter-10-20-s9-ability-4"
+  },
+  "chapter-10-21.md:9": {
+    "Распознавание семян": "chapter-10-21-s9-ability-1",
+    "Духовное Зрение": "chapter-10-21-s9-ability-3"
+  },
+  "chapter-10-22.md:9": {
+    "Чрезвычайная интуиция": "chapter-10-22-s9-ability-1",
+    "Предчувствие опасности": "chapter-10-22-s9-ability-2",
+    "Духовное Зрение": "chapter-10-22-s9-ability-3"
+  },
+  "chapter-10-15.md:9": {
+    "Изменение тела": "chapter-10-15-s9-ability-1",
+    "Острое зрение": "chapter-10-15-s9-ability-2",
+    "Убийственный приём": "chapter-10-15-s9-ability-3",
+    "Сосредоточенный взрыв силы": "chapter-10-15-s9-ability-4",
+    "Духовное зрение": "chapter-10-15-s9-ability-5"
+  },
+  "chapter-10-16.md:9": {
+    "Духовное зрение": "chapter-10-16-s9-ability-1",
+    "Восприятие падения": "chapter-10-16-s9-ability-2",
+    "Опьянение падением": "chapter-10-16-s9-ability-3",
+    "Власть злых желаний": "chapter-10-16-s9-ability-4",
+    "Искусство убийства": "chapter-10-16-s9-ability-5"
+  },
+  "chapter-10-17.md:9": {
+    "Скрытое безумие": "chapter-10-17-s9-ability-1",
+    "Сдерживание желаний": "chapter-10-17-s9-ability-2",
+    "Потворство желаниям": "chapter-10-17-s9-ability-3",
+    "Благоволение звёздного неба": "chapter-10-17-s9-ability-4",
+    "Духовное зрение": "chapter-10-17-s9-ability-5"
+  },
+  "chapter-10-12.md:9": {
+    "Убедительный собеседник": "chapter-10-12-s9-ability-1",
+    "Искажающее направление": "chapter-10-12-s9-ability-2",
+    "Обнаружение лазеек": "chapter-10-12-s9-ability-3",
+    "Духовное Зрение": "chapter-10-12-s9-ability-4"
+  },
+  "chapter-10-13.md:9": {
+    "Авторитет арбитра": "chapter-10-13-s9-ability-1",
+    "Искусство боя": "chapter-10-13-s9-ability-2",
+    "Вердикт": "chapter-10-13-s9-ability-3",
+    "Духовное зрение": "chapter-10-13-s9-ability-4"
+  },
+  "chapter-10-14.md:9": {
+    "Закон джунглей": "chapter-10-14-s9-ability-1",
+    "Изготовление ловушек": "chapter-10-14-s9-ability-2",
+    "Быстрое уклонение": "chapter-10-14-s9-ability-3",
+    "Духовное зрение": "chapter-10-14-s9-ability-4"
+  },
+  "chapter-10-09.md:9": {
+    "Духовное Зрение": "chapter-10-09-s9-ability-2",
+    "Зрение духов": "chapter-10-09-s9-ability-3"
+  },
+  "chapter-10-10.md:9": {
+    "Возлюбленный ночи": "chapter-10-10-s9-ability-1",
+    "Бессонность": "chapter-10-10-s9-ability-2",
+    "Тёмное зрение": "chapter-10-10-s9-ability-3",
+    "Предчувствие опасности": "chapter-10-10-s9-ability-4",
+    "Духовное зрение": "chapter-10-10-s9-ability-5"
+  },
+  "chapter-10-11.md:9": {
+    "Потусторонний бой": "chapter-10-11-s9-ability-1",
+    "Потусторонняя физическая подготовка": "chapter-10-11-s9-ability-2",
+    "Духовное Зрение": "chapter-10-11-s9-ability-3"
+  },
+  "chapter-10-07.md:9": {
+    "Чертог разума (дворец памяти)": "chapter-10-07-s9-ability-1",
+    "Владение ритуалами": "chapter-10-07-s9-ability-2",
+    "Знание языков": "chapter-10-07-s9-ability-3",
+    "Понимание знаний": "chapter-10-07-s9-ability-5",
+    "Потусторонние знания": "chapter-10-07-s9-ability-6",
+    "Духовное зрение": "chapter-10-07-s9-ability-7"
+  },
+  "chapter-10-08.md:9": {
+    "Восприятие скверны": "chapter-10-08-s9-ability-1",
+    "Духовное зрение": "chapter-10-08-s9-ability-2",
+    "Тайномолитвенное жертвоприношение": "chapter-10-08-s9-ability-3"
+  },
+  "chapter-10-06.md:9": {
+    "Восхваление мужества": "chapter-10-06-s9-ability-1",
+    "Восхваление благочестия": "chapter-10-06-s9-ability-2",
+    "Духовное зрение": "chapter-10-06-s9-ability-3"
+  },
+  "chapter-10-05.md:9": {
+    "Призрачная чешуя": "chapter-10-05-s9-ability-1",
+    "Подводное дыхание": "chapter-10-05-s9-ability-2",
+    "Равновесие": "chapter-10-05-s9-ability-3",
+    "Духовное зрение": "chapter-10-05-s9-ability-4"
+  },
+  "chapter-10-04.md:9": {
+    "Состояние Зрителя": "chapter-10-04-s9-ability-1",
+    "Психологическое воздействие": "chapter-10-04-s9-ability-2",
+    "Духовное Зрение": "chapter-10-04-s9-ability-3"
+  },
+  "chapter-10-03.md:9": {
+    "Ловкие руки": "chapter-10-03-s9-ability-1",
+    "Выдающаяся наблюдательность": "chapter-10-03-s9-ability-2",
+    "Кража": "chapter-10-03-s9-ability-3",
+    "Владение ритуалами": "chapter-10-03-s9-ability-4",
+    "Духовное Зрение": "chapter-10-03-s9-ability-5"
+  },
+  "chapter-10-02.md:9": {
+    "Открывание дверей": "chapter-10-02-s9-ability-1",
+    "Владение ритуалами": "chapter-10-02-s9-ability-2",
+    "Духовное Зрение": "chapter-10-02-s9-ability-3"
+  },
+  "chapter-10-01.md:9": {
+    "Гадание": "seer-9-ability-1",
+    "Владение ритуалами": "seer-9-ability-2",
+    "Духовное Зрение": "seer-9-ability-3"
+  }
+}
