@@ -11,7 +11,26 @@ for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f
  if(plain(before[f])!==plain(html))throw Error(f)
  ids.push(...html.matchAll(/data-ability="([^"]+)"/g))
 }
-const expected=Object.values(JSON.parse(fs.readFileSync('docs/.vitepress/abilities.json','utf8'))).flatMap(Object.values)
+const catalog = JSON.parse(fs.readFileSync('docs/.vitepress/abilities.json','utf8'))
+const expected=Object.values(catalog).flatMap(Object.values)
 const actual=ids.map(m=>m[1])
 if(Object.keys(before).length!==22 || new Set(actual).size!==actual.length || actual.sort().join()!==expected.sort().join())throw Error('Проверьте границы способностей')
 console.log('Текст сохранён во всех 22 путях. Уникальных способностей:',actual.length)
+
+const byId = new Map(Object.values(catalog).flatMap(group =>
+  Object.entries(group).map(([label, id]) => [id, label])))
+const ledger = new Set()
+for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd().split(/\r?\n/).slice(1)) {
+  const fields = line.split('\t')
+  const [id, old, name, volume, chapter, paragraph, zh, note] = fields
+  const label = byId.get(id)
+  if (!label || ledger.has(id) || fields.length !== 8 || !old || !name || !zh || !note ||
+      !/^\d+$/.test(paragraph) || Boolean(volume) !== Boolean(chapter) ||
+      (!label.startsWith('@') && label !== name)) throw Error('Проверьте словарь: ' + id)
+  ledger.add(id)
+}
+for (const [key, group] of Object.entries(catalog)) {
+  if (!/^chapter-10-0[1-6]\.md:[6-9]$/.test(key)) continue
+  for (const id of Object.values(group)) if (!ledger.has(id)) throw Error('Нет источника: ' + id)
+}
+console.log('Уникальных записей с источником:', ledger.size)
