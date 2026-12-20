@@ -42,7 +42,14 @@
   },
   "chapter-10-13.md:6": {
     "Авторитет": "chapter-10-13-s6-ability-1",
-    "Предписания": "chapter-10-13-s6-ability-2"
+    "Предписания": "chapter-10-13-s6-ability-2",
+    "«Запрещено!»": "chapter-10-13-s6-ability-2-1",
+    "«Заточение!»": "chapter-10-13-s6-ability-2-2",
+    "«Изоляция!»": "chapter-10-13-s6-ability-2-3",
+    "«Освобождение!»": "chapter-10-13-s6-ability-2-4",
+    "«Бичевание!»": "chapter-10-13-s6-ability-2-5",
+    "«Изгнание!»": "chapter-10-13-s6-ability-2-6",
+    "«Смерть!»": "chapter-10-13-s6-ability-2-7"
   },
   "chapter-10-14.md:6": {
     "Проницательность": "chapter-10-14-s6-ability-1",
@@ -170,7 +177,7 @@
   "chapter-10-13.md:7": {
     "Владение оружием": "chapter-10-13-s7-ability-1",
     "Кнут боли": "chapter-10-13-s7-ability-3",
-    "@**Духовное пронзание:** создаёт давление": "chapter-10-13-s7-ability-2"
+    "@**Духовный прокол:** вы сосредотачиваетесь": "chapter-10-13-s7-ability-2"
   },
   "chapter-10-14.md:7": {
     "Управление пламенем": "chapter-10-14-s7-ability-1"
@@ -287,7 +294,10 @@
   },
   "chapter-10-13.md:8": {
     "Потустороннее обнаружение": "chapter-10-13-s8-ability-1",
-    "Участок": "chapter-10-13-s8-ability-2"
+    "Участок": "chapter-10-13-s8-ability-2",
+    "Мистическая память": "chapter-10-13-s8-ability-1-1",
+    "Чутьё на зло, хаос и безумие": "chapter-10-13-s8-ability-1-2",
+    "Выслеживание и разведка": "chapter-10-13-s8-ability-1-3"
   },
   "chapter-10-14.md:8": {
     "Провокация": "chapter-10-14-s8-ability-1"
@@ -424,7 +434,15 @@
     "Авторитет арбитра": "chapter-10-13-s9-ability-1",
     "Искусство боя": "chapter-10-13-s9-ability-2",
     "Вердикт": "chapter-10-13-s9-ability-3",
-    "Духовное зрение": "chapter-10-13-s9-ability-4"
+    "Духовное зрение": "chapter-10-13-s9-ability-4",
+    "«Уходи!»": "chapter-10-13-s9-ability-3-1",
+    "«Верни!»": "chapter-10-13-s9-ability-3-2",
+    "«Извинись!»": "chapter-10-13-s9-ability-3-3",
+    "«Сдайся!»": "chapter-10-13-s9-ability-3-4",
+    "«Расскажи!»": "chapter-10-13-s9-ability-3-5",
+    "«Раскайся!»": "chapter-10-13-s9-ability-3-6",
+    "«Предстань перед законом!»": "chapter-10-13-s9-ability-3-7",
+    "«Искупи вину!»": "chapter-10-13-s9-ability-3-8"
   },
   "chapter-10-14.md:9": {
     "Закон джунглей": "chapter-10-14-s9-ability-1",
