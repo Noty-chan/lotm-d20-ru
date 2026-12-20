@@ -5,7 +5,7 @@ export function pathTypography(md) {
   md.core.ruler.after('inline', 'path-typography', ({ tokens, env }) => {
     const file = env.relativePath?.match(/(?:^|\/)(chapter-10-(\d\d)\.md)$/)
     if (!file || +file[2] < 1 || +file[2] > 22) return
-    let entries, prefixes = []
+    let entries, parent, prefixes = []
     for (let i = 0; i < tokens.length; i++) {
       const block = tokens[i], line = tokens[i+1]
       // A multi-paragraph option owns its examples, conditions and sublists.
@@ -20,6 +20,7 @@ export function pathTypography(md) {
       if (line?.type !== 'inline') continue
       if (block.tag === 'h1') block.attrJoin('class','path-title path-'+file[2])
       if (block.tag === 'h2') {
+        parent = undefined
         entries = abilities[file[1]+':'+line.content.match(/^(\d)\./)?.[1]]
         prefixes = Object.keys(entries ?? {}).filter(key => key.startsWith('@'))
         block.attrJoin('class','path-rank')
@@ -32,7 +33,11 @@ export function pathTypography(md) {
       const title = (block.tag === 'h3' ? line.content : label?.[1] || label?.[2])?.replace(/[.:：]$/, '')
       // @ distinguishes repeated labels by their opening words, including unheaded prose.
       const key = prefixes.find(prefix => line.content.startsWith(prefix.slice(1))) ?? title
-      const id = block.level === 0 && Object.hasOwn(entries ?? {}, key) && entries[key]
+      const match = Object.hasOwn(entries ?? {}, key) && entries[key]
+      // A named choice can have its own ID inside the parent's Markdown list.
+      const nested = block.level === 2 && parent && match && match.startsWith(parent+'-')
+      const id = (block.level === 0 || nested) && match
+      if (id && !/-ability-\d+-\d+$/.test(id)) parent = id
       if (block.tag === 'p' && !id && strong?.type !== 'strong_open') continue
       block.attrJoin('class','path-'+file[2])
       if (strong?.type === 'strong_open') strong.attrJoin('class','path-label')

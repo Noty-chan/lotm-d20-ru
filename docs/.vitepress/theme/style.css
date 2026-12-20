@@ -251,7 +251,7 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
   padding-inline-start: 1.65em;
 }
 .vp-doc ol.path-options > li,
-.vp-doc p.path-subability {
+.vp-doc p.path-subability:not(li > p) {
   border-inline-start: 2px solid color-mix(in srgb, var(--path-accent) 58%, var(--vp-c-divider));
   padding-inline-start: clamp(.65em, 2vw, 1.2em);
   margin-block: 1.35em;
