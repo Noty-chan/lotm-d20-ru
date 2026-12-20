@@ -1,15 +1,15 @@
 import abilities from './abilities.json' with { type: 'json' }
 
 // Path number is independent of translated titles. Only alter presentation.
-const hues = [273,226,46,325,207,75,248,12,183,286,26,303,87,22,340,355,151,262,62,350,136,195]
 export function pathTypography(md) {
   md.core.ruler.after('inline', 'path-typography', ({ tokens, env }) => {
     const file = env.relativePath?.match(/(?:^|\/)(chapter-10-(\d\d)\.md)$/)
-    if (!file || !hues[+file[2]-1]) return
+    if (!file || +file[2] < 1 || +file[2] > 22) return
     let entries, prefixes = []
     for (let i = 0; i < tokens.length; i++) {
       const block = tokens[i], line = tokens[i+1]
       if (line?.type !== 'inline') continue
+      if (block.tag === 'h1') block.attrJoin('class','path-title path-'+file[2])
       if (block.tag === 'h2') {
         entries = abilities[file[1]+':'+line.content.match(/^(\d)\./)?.[1]]
         prefixes = Object.keys(entries ?? {}).filter(key => key.startsWith('@'))
@@ -25,7 +25,7 @@ export function pathTypography(md) {
       const key = prefixes.find(prefix => line.content.startsWith(prefix.slice(1))) ?? title
       const id = block.level === 0 && Object.hasOwn(entries ?? {}, key) && entries[key]
       if (block.tag === 'p' && !id && strong?.type !== 'strong_open') continue
-      block.attrSet('style','--path-hue:'+hues[+file[2]-1])
+      block.attrJoin('class','path-'+file[2])
       if (strong?.type === 'strong_open') strong.attrJoin('class','path-label')
       if (!id) continue
       if (dash && strong.type === 'strong_open') {

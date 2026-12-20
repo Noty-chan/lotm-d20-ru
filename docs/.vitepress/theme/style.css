@@ -165,15 +165,37 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
 .VPSidebar .VPSidebarItem.level-1.is-active .text { font-weight: 700; }
 .VPSidebarItem .text { line-height: 1.4; }
 
+.path-01 { --ink-light: #56537b; --ink-dark: #bfbadf; --path-accent: #8276b4; } /* Дурак */
+.path-02 { --ink-light: #88500a; --ink-dark: #f3bb63; --path-accent: #cb8426; } /* Ученик */
+.path-03 { --ink-light: #785017; --ink-dark: #d8b88c; --path-accent: #96713d; } /* Ошибка */
+.path-04 { --ink-light: #7620b8; --ink-dark: #cf8aff; --path-accent: #942ce4; } /* Зритель */
+.path-05 { --ink-light: #103b77; --ink-dark: #78afff; --path-accent: #134eaa; } /* Моряк */
+.path-06 { --ink-light: #805e00; --ink-dark: #ffdb58; --path-accent: #e9b10e; } /* Солнце */
+.path-07 { --ink-light: #075975; --ink-dark: #7ecde8; --path-accent: #238cab; } /* Читатель */
+.path-08 { --ink-light: #7e2348; --ink-dark: #de86ab; --path-accent: #912451; } /* Повешенный */
+.path-09 { --ink-light: #075139; --ink-dark: #60c99c; --path-accent: #087048; } /* Смерть */
+.path-10 { --ink-light: #302478; --ink-dark: #9c9bff; --path-accent: #4d3baf; } /* Бессонный */
+.path-11 { --ink-light: #92411b; --ink-dark: #ffaa6c; --path-accent: #d86c30; } /* Воин */
+.path-12 { --ink-light: #494851; --ink-dark: #c0bcc9; --path-accent: #73717f; } /* Чёрный Император */
+.path-13 { --ink-light: #665327; --ink-dark: #e1cf93; --path-accent: #b59a56; } /* Арбитр */
+.path-14 { --ink-light: #c4121a; --ink-dark: #ff6868; --path-accent: #ff2429; } /* Красный Жрец */
+.path-15 { --ink-light: #b2156b; --ink-dark: #ff8eca; --path-accent: #f245a4; } /* Демонесса */
+.path-16 { --ink-light: #801923; --ink-dark: #df7c73; --path-accent: #a12026; } /* Бездна */
+.path-17 { --ink-light: #3c5a50; --ink-dark: #a1c0ae; --path-accent: #658c78; } /* Мутант */
+.path-18 { --ink-light: #883180; --ink-dark: #e6a2e7; --path-accent: #b453b8; } /* Жрец Тайн */
+.path-19 { --ink-light: #79432d; --ink-dark: #e1a589; --path-accent: #ac6947; } /* Эрудит */
+.path-20 { --ink-light: #9c1748; --ink-dark: #ff759c; --path-accent: #d42b61; } /* Луна */
+.path-21 { --ink-light: #426719; --ink-dark: #a5d978; --path-accent: #689f36; } /* Земля */
+.path-22 { --ink-light: #00645e; --ink-dark: #6aded6; --path-accent: #1caaa1; } /* Судьба */
+
 /* Path chapters — a single reading column, with marginal rules for abilities. */
-.vp-doc :is(.path-rank,.path-ability,.path-label) {
-  color: oklch(41% .102 var(--path-hue));
+.vp-doc :is(.path-title,.path-rank,h3.path-ability,.path-label) {
+  color: var(--ink-light);
 }
-.dark .vp-doc :is(.path-rank,.path-ability,.path-label) {
-  color: oklch(82% .097 var(--path-hue));
+.dark .vp-doc :is(.path-title,.path-rank,h3.path-ability,.path-label) {
+  color: var(--ink-dark);
 }
-.vp-doc p.path-ability, .dark .vp-doc p.path-ability {
-  color: inherit;
+.vp-doc p.path-ability {
   margin-block: 2em .85em;
 }
 .vp-doc .path-ability > .path-label {
@@ -188,13 +210,13 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
   display: block;
   height: 1px;
   margin-bottom: .72em;
-  background: linear-gradient(to right, currentColor 2.4em, var(--vp-c-divider) 2.4em, transparent);
+  background: linear-gradient(to right, var(--path-accent) 2.4em, var(--vp-c-divider) 2.4em, transparent);
 }
 @media print {
   .vp-doc .path-ability > .path-label { break-after: avoid; }
 }
 .vp-doc p.path-prose {
-  border-inline-start: 2px solid oklch(62% .1 var(--path-hue));
+  border-inline-start: 2px solid var(--path-accent);
   padding-inline-start: 1em;
 }
 
