@@ -3,7 +3,14 @@
     "BUG": "chapter-10-03-s0-ability-1"
   },
   "chapter-10-18.md:6": {
-    "Запись свитков": "chapter-10-18-s6-ability-1"
+    "Запись свитков": "chapter-10-18-s6-ability-1",
+    "Использование свитка": "chapter-10-18-s6-ability-1-1",
+    "Улучшение свитка": "chapter-10-18-s6-ability-1-2",
+    "Непрерывное поддержание": "chapter-10-18-s6-ability-1-3",
+    "Одна цель": "chapter-10-18-s6-ability-1-4",
+    "Урон": "chapter-10-18-s6-ability-1-5",
+    "Создание предметов": "chapter-10-18-s6-ability-1-6",
+    "Замена проверки": "chapter-10-18-s6-ability-1-7"
   },
   "chapter-10-19.md:6": {
     "Изготовление чудесных предметов": "chapter-10-19-s6-ability-1",
@@ -159,7 +166,16 @@
     "Быстрое божественное слово": "chapter-10-18-s7-ability-1",
     "Усиление знанием": "chapter-10-18-s7-ability-2",
     "Заклинатель": "chapter-10-18-s7-ability-3",
-    "Колдовство с материалами": "chapter-10-18-s7-ability-4"
+    "Колдовство с материалами": "chapter-10-18-s7-ability-4",
+    "Огненный шар": "chapter-10-18-s7-ability-3-1",
+    "Заморозка": "chapter-10-18-s7-ability-3-2",
+    "Гром": "chapter-10-18-s7-ability-3-3",
+    "Собственные заклинания": "chapter-10-18-s7-ability-3-4",
+    "Волны": "chapter-10-18-s7-ability-4-1",
+    "Тернии": "chapter-10-18-s7-ability-4-2",
+    "Тень": "chapter-10-18-s7-ability-4-3",
+    "Паралич": "chapter-10-18-s7-ability-4-4",
+    "Падение пера": "chapter-10-18-s7-ability-4-5"
   },
   "chapter-10-19.md:7": {
     "Духовная оценка": "chapter-10-19-s7-ability-1",
@@ -400,7 +416,12 @@
     "Прилив сил": "chapter-10-17-s8-ability-1-3"
   },
   "chapter-10-18.md:8": {
-    "Боевая магия": "chapter-10-18-s8-ability-1"
+    "Боевая магия": "chapter-10-18-s8-ability-1",
+    "Броня знания": "chapter-10-18-s8-ability-1-1",
+    "Невидимый слуга": "chapter-10-18-s8-ability-1-2",
+    "Боевой кулак": "chapter-10-18-s8-ability-1-3",
+    "Ладонь контратаки": "chapter-10-18-s8-ability-1-4",
+    "Ускорение": "chapter-10-18-s8-ability-1-5"
   },
   "chapter-10-19.md:8": {
     "Применение ритуалов": "chapter-10-19-s8-ability-1",
@@ -458,7 +479,16 @@
     "Взгляд за завесу": "chapter-10-18-s9-ability-2",
     "Быстрая ритуальная магия": "chapter-10-18-s9-ability-3",
     "Мастерство ритуалов": "chapter-10-18-s9-ability-4",
-    "Гадание": "chapter-10-18-s9-ability-5"
+    "Гадание": "chapter-10-18-s9-ability-5",
+    "Критический успех": "chapter-10-18-s9-ability-2-1",
+    "Критический провал": "chapter-10-18-s9-ability-2-2",
+    "Материалы для заклинаний": "chapter-10-18-s9-ability-3-1",
+    "Гадание на Таро": "chapter-10-18-s9-ability-5-1",
+    "Гадание на монете": "chapter-10-18-s9-ability-5-2",
+    "Астрология": "chapter-10-18-s9-ability-5-3",
+    "Гадание с помощью прута": "chapter-10-18-s9-ability-5-4",
+    "Гадание с маятником": "chapter-10-18-s9-ability-5-5",
+    "Гадание во сне": "chapter-10-18-s9-ability-5-6"
   },
   "chapter-10-19.md:9": {
     "Пробуждение памяти": "chapter-10-19-s9-ability-1",
