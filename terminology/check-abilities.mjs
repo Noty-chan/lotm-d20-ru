@@ -38,7 +38,7 @@ for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd()
   ledger.add(id)
 }
 for (const [key, group] of Object.entries(catalog)) {
-  if (!/^chapter-10-0[1-8]\.md:[6-9]$/.test(key)) continue
+  if (!/^chapter-10-0[1-9]\.md:[6-9]$/.test(key)) continue
   for (const id of Object.values(group)) if (!ledger.has(id)) throw Error('Нет источника: ' + id)
 }
 console.log('Уникальных записей с источником:', ledger.size)
