@@ -34,7 +34,7 @@ pageClass: reader-home
 - [Красный Жрец · Охотник](/book/chapter-10-14)
 - [Ведьма · Убийца](/book/chapter-10-15)
 - [Бездна · Преступник](/book/chapter-10-16)
-- [Нелюдь · Заключённый](/book/chapter-10-17)
+- [Мутант · Заключённый](/book/chapter-10-17)
 - [Жрец Тайн](/book/chapter-10-18)
 - [Совершенный · Эрудит](/book/chapter-10-19)
 - [Луна · Аптекарь](/book/chapter-10-20)
