@@ -22,7 +22,7 @@ b.core.ruler.push('check-path-lists', ({tokens,env}) => {
 })
 for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f))){
  let s=fs.readFileSync('docs/book/'+f,'utf8'),env={relativePath:'book/'+f},html=b.render(s,env)
- const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'10':[5,4,4],'13':[2,3],'14':[2],'17':[2,3,2]}
+ const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'10':[5,4,4],'11':[5,5,2,2],'13':[2,3],'14':[2],'17':[2,3,2]}
  const expectedGroups=groups[f.slice(-5,-3)]
  if(expectedGroups && env.options?.join()!==expectedGroups.join())throw Error('Проверьте вложенные варианты '+f)
  const plain=h=>h.replace(/<[^>]+>/g,'')
@@ -56,7 +56,7 @@ for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd()
   ledger.add(id)
 }
 for (const [key, group] of Object.entries(catalog)) {
-  if (!/^chapter-10-(?:0[1-9]\.md:[6-9]|10\.md:[6-9]|11\.md:9)$/.test(key)) continue
+  if (!/^chapter-10-(?:0[1-9]\.md:[6-9]|10\.md:[6-9]|11\.md:[6-9])$/.test(key)) continue
   for (const id of Object.values(group)) if (!ledger.has(id)) throw Error('Нет источника: ' + id)
 }
 console.log('Уникальных записей с источником:', ledger.size)

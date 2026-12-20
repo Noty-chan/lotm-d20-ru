@@ -35,9 +35,11 @@ export function pathTypography(md) {
       const key = prefixes.find(prefix => line.content.startsWith(prefix.slice(1))) ?? title
       const match = Object.hasOwn(entries ?? {}, key) && entries[key]
       // A named choice can have its own ID inside the parent's Markdown list.
-      const nested = block.level === 2 && parent && match && match.startsWith(parent+'-')
-      const id = (block.level === 0 || nested) && match
-      if (id && !/-ability-\d+-\d+$/.test(id)) parent = id
+      const child = match && /-ability-\d+-\d+$/.test(match)
+      const id = child
+        ? (block.level === 0 || block.level === 2) && parent && match.startsWith(parent+'-') && match
+        : block.level === 0 && match
+      if (id && !child) parent = id
       if (block.tag === 'p' && !id && strong?.type !== 'strong_open') continue
       block.attrJoin('class','path-'+file[2])
       if (strong?.type === 'strong_open') strong.attrJoin('class','path-label')
