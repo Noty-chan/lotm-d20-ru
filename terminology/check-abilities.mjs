@@ -27,7 +27,7 @@ for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f
    const limits=s.split('\n').filter(line=>/рассе.*24 часов/.test(line))
    if(limits.length!==1 || !/(?:менее|меньше) 24 часов/.test(limits[0])) throw Error('Порог видимости духов: '+f)
  }
- const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'10':[5,4,4],'11':[5,5,2,2],'12':[2,3,3,4,4,3,3],'13':[3,2,2,2,3],'14':[5,2,2,3,7,2],'15':[2,4,2,3,2,2,2,5,3],'16':[6,4,4,11],'17':[6,2,3,2],'18':[2,6,5,4,5,5]}
+ const groups={'02':[2],'04':[2],'05':[5,7,7],'08':[5],'09':[2],'10':[5,4,4],'11':[5,5,2,2],'12':[2,3,3,4,4,3,3],'13':[3,2,2,2,3],'14':[5,2,2,3,7,2],'15':[2,4,2,3,2,2,2,5,3],'16':[6,4,4,11],'17':[6,2,3,2],'18':[2,6,5,4,5,5],'19':[8,5,3,4,10]}
  const expectedGroups=groups[f.slice(-5,-3)]
  if(expectedGroups && env.options?.join()!==expectedGroups.join())throw Error('Проверьте вложенные варианты '+f)
  const plain=h=>h.replace(/<[^>]+>/g,'')
@@ -61,7 +61,7 @@ for (const line of fs.readFileSync('terminology/abilities.tsv','utf8').trimEnd()
   ledger.add(id)
 }
 for (const [key, group] of Object.entries(catalog)) {
-  if (!/^chapter-10-(?:0[1-9]|1[0-8])\.md:[6-9]$/.test(key)) continue
+  if (!/^chapter-10-(?:0[1-9]|1[0-9])\.md:[6-9]$/.test(key)) continue
   for (const id of Object.values(group)) if (!ledger.has(id)) throw Error('Нет источника: ' + id)
 }
 console.log('Уникальных записей с источником:', ledger.size)
