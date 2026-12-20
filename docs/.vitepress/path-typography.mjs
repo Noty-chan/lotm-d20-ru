@@ -6,12 +6,13 @@ export function pathTypography(md) {
   md.core.ruler.after('inline', 'path-typography', ({ tokens, env }) => {
     const file = env.relativePath?.match(/(?:^|\/)(chapter-10-(\d\d)\.md)$/)
     if (!file || !hues[+file[2]-1]) return
-    let entries
+    let entries, prefixes = []
     for (let i = 0; i < tokens.length; i++) {
       const block = tokens[i], line = tokens[i+1]
       if (line?.type !== 'inline') continue
       if (block.tag === 'h2') {
         entries = abilities[file[1]+':'+line.content.match(/^(\d)\./)?.[1]]
+        prefixes = Object.keys(entries ?? {}).filter(key => key.startsWith('@'))
         block.attrJoin('class','path-rank')
       }
       if (!['h2','h3','p'].includes(block.tag)) continue
@@ -20,7 +21,9 @@ export function pathTypography(md) {
       const strong = dash || (parts[0]?.type === 'text' && !parts[0].content) ? parts[1] : parts[0]
       const label = line.content.match(/^(?:— )?(?:\*\*([^*]+)\*\*|([^:\n]{2,60}):)/)
       const title = (block.tag === 'h3' ? line.content : label?.[1] || label?.[2])?.replace(/[.:：]$/, '')
-      const id = block.level === 0 && Object.hasOwn(entries ?? {}, title) && entries[title]
+      // @ distinguishes repeated labels by their opening words, including unheaded prose.
+      const key = prefixes.find(prefix => line.content.startsWith(prefix.slice(1))) ?? title
+      const id = block.level === 0 && Object.hasOwn(entries ?? {}, key) && entries[key]
       if (block.tag === 'p' && !id && strong?.type !== 'strong_open') continue
       block.attrSet('style','--path-hue:'+hues[+file[2]-1])
       if (strong?.type === 'strong_open') strong.attrJoin('class','path-label')
@@ -29,7 +32,9 @@ export function pathTypography(md) {
         const prefix = parts.shift()
         parts.splice(1, 0, prefix)
       }
-      if (block.tag === 'p' && !label[1]) {
+      if (key.startsWith('@') && strong?.type !== 'strong_open') {
+        block.attrJoin('class','path-prose')
+      } else if (block.tag === 'p' && !label?.[1]) {
         const first = parts[0]
         if (first.type !== 'text' || !first.content.startsWith(title+':')) continue
         const open = new first.constructor('strong_open','strong',1)

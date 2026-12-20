@@ -193,3 +193,7 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
 @media print {
   .vp-doc .path-ability > .path-label { break-after: avoid; }
 }
+.vp-doc p.path-prose {
+  border-inline-start: 2px solid oklch(62% .1 var(--path-hue));
+  padding-inline-start: 1em;
+}
