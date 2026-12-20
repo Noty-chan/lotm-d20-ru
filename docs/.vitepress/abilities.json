@@ -43,7 +43,17 @@
   },
   "chapter-10-21.md:6": {
     "Скрещивание существ": "chapter-10-21-s6-ability-1",
-    "Создание сильного яда": "chapter-10-21-s6-ability-2"
+    "Создание сильного яда": "chapter-10-21-s6-ability-2",
+    "Определите существ для преобразования": "chapter-10-21-s6-ability-1-1",
+    "Теоретическая стадия": "chapter-10-21-s6-ability-1-2",
+    "Экспериментальная стадия": "chapter-10-21-s6-ability-1-3",
+    "Стадия анализа": "chapter-10-21-s6-ability-1-4",
+    "Стадия результата": "chapter-10-21-s6-ability-1-5",
+    "Сильный зуд": "chapter-10-21-s6-ability-2-1",
+    "Учащённое дыхание": "chapter-10-21-s6-ability-2-2",
+    "Неудержимый смех": "chapter-10-21-s6-ability-2-3",
+    "Рвота": "chapter-10-21-s6-ability-2-4",
+    "Кашель": "chapter-10-21-s6-ability-2-5"
   },
   "chapter-10-22.md:6": {
     "Бедствие": "chapter-10-22-s6-ability-1",
@@ -233,7 +243,18 @@
   },
   "chapter-10-21.md:7": {
     "Урожай": "chapter-10-21-s7-ability-1",
-    "Управление растениями": "chapter-10-21-s7-ability-2"
+    "Управление растениями": "chapter-10-21-s7-ability-2",
+    "Лозы": "chapter-10-21-s7-ability-1-1",
+    "Ядовитые грибы": "chapter-10-21-s7-ability-1-2",
+    "Плотоядный цветок": "chapter-10-21-s7-ability-1-3",
+    "Конопля": "chapter-10-21-s7-ability-1-4",
+    "Трава или кустарник": "chapter-10-21-s7-ability-1-5",
+    "Грибы": "chapter-10-21-s7-ability-1-6",
+    "Цветочное поле": "chapter-10-21-s7-ability-1-7",
+    "Управление атакой": "chapter-10-21-s7-ability-2-1",
+    "Обвивание тела": "chapter-10-21-s7-ability-2-2",
+    "Укрытие среди растений": "chapter-10-21-s7-ability-2-3",
+    "Управление формой": "chapter-10-21-s7-ability-2-4"
   },
   "chapter-10-22.md:7": {
     "Удача": "chapter-10-22-s7-ability-1"
@@ -485,7 +506,10 @@
   "chapter-10-21.md:8": {
     "Лечение тяжёлых недугов": "chapter-10-21-s8-ability-1",
     "Исцеление": "chapter-10-21-s8-ability-2",
-    "Сшивание души": "chapter-10-21-s8-ability-3"
+    "Сшивание души": "chapter-10-21-s8-ability-3",
+    "Лёгкое ранение": "chapter-10-21-s8-ability-1-1",
+    "Ранение средней тяжести": "chapter-10-21-s8-ability-1-2",
+    "Тяжёлое ранение": "chapter-10-21-s8-ability-1-3"
   },
   "chapter-10-22.md:8": {
     "Гадание": "chapter-10-22-s8-ability-1",
@@ -583,7 +607,13 @@
   "chapter-10-21.md:9": {
     "Распознавание семян": "chapter-10-21-s9-ability-1",
     "Духовное зрение": "chapter-10-21-s9-ability-3",
-    "@**Определение погоды:** вы умеете": "chapter-10-21-s9-ability-2"
+    "@**Определение погоды:** вы умеете": "chapter-10-21-s9-ability-2",
+    "Обычные культуры": "chapter-10-21-s9-ability-1-1",
+    "Потусторонние культуры": "chapter-10-21-s9-ability-1-2",
+    "Весна": "chapter-10-21-s9-ability-2-1",
+    "Лето": "chapter-10-21-s9-ability-2-2",
+    "Осень": "chapter-10-21-s9-ability-2-3",
+    "Зима": "chapter-10-21-s9-ability-2-4"
   },
   "chapter-10-22.md:9": {
     "Чрезвычайная интуиция": "chapter-10-22-s9-ability-1",
