@@ -955,5 +955,36 @@
     "Ложное подводное дыхание": "chapter-10-01-s5-ability-5-4",
     "Бумажное оружие": "chapter-10-01-s5-ability-5-5",
     "Создание иллюзий": "chapter-10-01-s5-ability-5-6"
+  },
+  "chapter-10-01.md:4": {
+    "Обмен местами": "chapter-10-01-s4-ability-1",
+    "Передача способностей марионетке": "chapter-10-01-s4-ability-2",
+    "Спиритический контакт с марионеткой": "chapter-10-01-s4-ability-3",
+    "Потеря червей духа": "chapter-10-01-s4-ability-4"
+  },
+  "chapter-10-01.md:3": {
+    "Помощь истории": "chapter-10-01-s3-ability-1",
+    "Вызов исторических образов": "chapter-10-01-s3-ability-2",
+    "Восстановление себя": "chapter-10-01-s3-ability-3",
+    "Бумажная фигурка-заменитель": "chapter-10-01-s3-ability-4",
+    "Серый туман": "chapter-10-01-s3-ability-5"
+  },
+  "chapter-10-01.md:2": {
+    "Желание": "chapter-10-01-s2-ability-1",
+    "Воскрешение": "chapter-10-01-s2-ability-2",
+    "Влияние на будущее": "chapter-10-01-s2-ability-3"
+  },
+  "chapter-10-01.md:1": {
+    "Прививка времени": "chapter-10-01-s1-ability-1-2",
+    "Прививка": "chapter-10-01-s1-ability-1",
+    "Прививка пространства": "chapter-10-01-s1-ability-1-1",
+    "Регенерация нитей": "chapter-10-01-s1-ability-2",
+    "Область Тайн": "chapter-10-01-s1-ability-3"
+  },
+  "chapter-10-01.md:0": {
+    "Взгляд божества": "chapter-10-01-s0-ability-1",
+    "Слепой и глупый бог": "chapter-10-01-s0-ability-2",
+    "Аура глупости": "chapter-10-01-s0-ability-2-1",
+    "Обман": "chapter-10-01-s0-ability-2-2"
   }
 }
