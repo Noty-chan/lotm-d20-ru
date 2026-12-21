@@ -32,6 +32,10 @@ for(let f of fs.readdirSync('docs/book').filter(f=>/^chapter-10-\d\d.md$/.test(f
  if(expectedGroups && env.options?.join()!==expectedGroups.join())throw Error('Проверьте вложенные варианты '+f+' (ожидалось '+expectedGroups+', получено '+env.options+')')
  const plain=h=>h.replace(/<[^>]+>/g,'')
  if(plain(before[f])!==plain(html))throw Error(f)
+ for (const [tag,id] of html.matchAll(/<p\b[^>]* data-ability="([^"]+)"[^>]*>/g)) {
+   const parent = id.match(/^(.+-ability-\d+(?:-\d+)*)-\d+$/)?.[1]
+   if (parent && !tag.includes('data-ability-parent="'+parent+'"')) throw Error('Нет связи '+id)
+ }
  ids.push(...html.matchAll(/data-ability="([^"]+)"/g))
 }
 const catalog = JSON.parse(fs.readFileSync('docs/.vitepress/abilities.json','utf8'))
@@ -46,7 +50,7 @@ const byId = new Map(Object.values(catalog).flatMap(group =>
 for (const [key, group] of Object.entries(catalog)) {
   const local = new Set(Object.values(group))
   for (const id of local) {
-    const parent = id.match(/^(.+-ability-\d+)-\d+$/)?.[1]
+    const parent = id.match(/^(.+-ability-\d+(?:-\d+)*)-\d+$/)?.[1]
     if (parent && !local.has(parent)) throw Error('Нет группы в ' + key + ': ' + id)
   }
 }

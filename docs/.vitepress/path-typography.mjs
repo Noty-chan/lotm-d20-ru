@@ -5,7 +5,8 @@ export function pathTypography(md) {
   md.core.ruler.after('inline', 'path-typography', ({ tokens, env }) => {
     const file = env.relativePath?.match(/(?:^|\/)(chapter-10-(\d\d)\.md)$/)
     if (!file || +file[2] < 1 || +file[2] > 22) return
-    let entries, parent, prefixes = []
+    let entries, prefixes = []
+    const ancestors = []
     for (let i = 0; i < tokens.length; i++) {
       const block = tokens[i], line = tokens[i+1]
       // A multi-paragraph option owns its examples, conditions and sublists.
@@ -17,10 +18,11 @@ export function pathTypography(md) {
         }
         if (count > 1 && paragraphs > count) block.attrJoin('class','path-options path-'+file[2])
       }
+      if (block.type === 'list_item_close') ancestors.length = Math.min(ancestors.length, (block.level+1)/2)
       if (line?.type !== 'inline') continue
       if (block.tag === 'h1') block.attrJoin('class','path-title path-'+file[2])
       if (block.tag === 'h2') {
-        parent = undefined
+        ancestors.length = 0
         entries = abilities[file[1]+':'+line.content.match(/^(\d)\./)?.[1]]
         prefixes = Object.keys(entries ?? {}).filter(key => key.startsWith('@'))
         block.attrJoin('class','path-rank')
@@ -35,11 +37,15 @@ export function pathTypography(md) {
       const key = prefixes.find(prefix => line.content.startsWith(prefix.slice(1))) ?? title
       const match = Object.hasOwn(entries ?? {}, key) && entries[key]
       // A named choice can have its own ID inside the parent's Markdown list.
-      const child = match && /-ability-\d+-\d+$/.test(match)
-      const id = child
-        ? (block.level === 0 || block.level === 2) && parent && match.startsWith(parent+'-') && match
-        : block.level === 0 && match
-      if (id && !child) parent = id
+      const depth = match ? match.split('-ability-')[1].split('-').length - 1 : 0
+      const parent = depth ? match.slice(0, match.lastIndexOf('-')) : undefined
+      const id = (block.level === depth * 2 || (depth === 1 && block.level === 0))
+        && (!depth || ancestors[depth - 1] === parent) && match
+      if (id) {
+        ancestors.length = depth
+        ancestors.push(id)
+        if (parent) block.attrSet('data-ability-parent', parent)
+      }
       if (block.tag === 'p' && !id && strong?.type !== 'strong_open') continue
       block.attrJoin('class','path-'+file[2])
       if (strong?.type === 'strong_open') strong.attrJoin('class','path-label')
@@ -60,7 +66,7 @@ export function pathTypography(md) {
         first.content = first.content.slice(text.content.length)
         parts.unshift(open,text,new first.constructor('strong_close','strong',-1))
       }
-      block.attrJoin('class', /-ability-\d+-\d+$/.test(id) ? 'path-subability' : 'path-ability')
+      block.attrJoin('class', depth ? 'path-subability' : 'path-ability')
       block.attrSet('data-ability',id)
     }
   })
