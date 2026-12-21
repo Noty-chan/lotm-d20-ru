@@ -165,7 +165,7 @@ button:focus-visible, a:focus-visible, .reader-table:focus-visible {
 .VPSidebar .VPSidebarItem.level-1.is-active .text { font-weight: 700; }
 .VPSidebarItem .text { line-height: 1.4; }
 
-.path-01 { --ink-light: #56537b; --ink-dark: #bfbadf; --path-accent: #8276b4; } /* Дурак */
+.path-01 { --ink-light: #56537b; --ink-dark: #bfbadf; --path-accent: #8276b4; } /* Шут */
 .path-02 { --ink-light: #88500a; --ink-dark: #f3bb63; --path-accent: #cb8426; } /* Ученик */
 .path-03 { --ink-light: #785017; --ink-dark: #d8b88c; --path-accent: #96713d; } /* Ошибка */
 .path-04 { --ink-light: #7620b8; --ink-dark: #cf8aff; --path-accent: #942ce4; } /* Зритель */
