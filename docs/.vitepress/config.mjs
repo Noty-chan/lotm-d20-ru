@@ -11,6 +11,19 @@ export default defineConfig({
     html: false,
     config(md) {
       pathTypography(md)
+      // Preserve standalone legacy links without enabling raw HTML in book text.
+      md.core.ruler.after('inline', 'legacy-book-anchors', ({ tokens }) => {
+        for (let i = 1; i < tokens.length - 1; i++) {
+          const token = tokens[i]
+          if (token.type !== 'inline' || tokens[i - 1].type !== 'paragraph_open' ||
+              tokens[i + 1].type !== 'paragraph_close') continue
+          const match = /^<a id="([а-яёa-z0-9-]+)"><\/a>$/u.exec(token.content)
+          if (!match) continue
+          tokens[i - 1].hidden = tokens[i + 1].hidden = true
+          token.children = [new token.constructor('html_inline', '', 0)]
+          token.children[0].content = `<a id="${match[1]}"></a>`
+        }
+      })
       md.renderer.rules.table_open = () => '<div class="reader-table" role="region" aria-label="Таблица" tabindex="0"><table>\n'
       md.renderer.rules.table_close = () => '</table></div>\n'
     }
